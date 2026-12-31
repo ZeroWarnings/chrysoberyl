@@ -14,9 +14,9 @@ _It reports what changed, not which pixels differ, and it gives the same verdict
 </p>
 
 <p align="center">
-  <a href="https://github.com/stiven-gjekaj/chrysoberyl/actions/workflows/determinism.yml"><img src="https://github.com/stiven-gjekaj/chrysoberyl/actions/workflows/determinism.yml/badge.svg" alt="The determinism workflow"/></a>
-  <a href="https://github.com/stiven-gjekaj/chrysoberyl/actions/workflows/ci.yml"><img src="https://github.com/stiven-gjekaj/chrysoberyl/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
-  <a href="https://github.com/stiven-gjekaj/chrysoberyl/releases/latest"><img src="https://img.shields.io/github/v/release/stiven-gjekaj/chrysoberyl?style=flat-square&color=blue&label=release" alt="The latest GitHub release"/></a>
+  <a href="https://github.com/ZeroWarnings/chrysoberyl/actions/workflows/determinism.yml"><img src="https://github.com/ZeroWarnings/chrysoberyl/actions/workflows/determinism.yml/badge.svg" alt="The determinism workflow"/></a>
+  <a href="https://github.com/ZeroWarnings/chrysoberyl/actions/workflows/ci.yml"><img src="https://github.com/ZeroWarnings/chrysoberyl/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <a href="https://github.com/ZeroWarnings/chrysoberyl/releases/latest"><img src="https://img.shields.io/github/v/release/ZeroWarnings/chrysoberyl?style=flat-square&color=blue&label=release" alt="The latest GitHub release"/></a>
   <img src="https://img.shields.io/badge/license-gpl--3.0-green?style=flat-square" alt="GPL-3.0 License"/>
 </p>
 
@@ -26,7 +26,7 @@ _It reports what changed, not which pixels differ, and it gives the same verdict
   <a href="#formats"><b>Formats</b></a> |
   <a href="#rules"><b>Rules</b></a> |
   <a href="docs/DESIGN.md"><b>Design</b></a> |
-  <a href="https://stiven-gjekaj.github.io/chrysoberyl/"><b>API</b></a>
+  <a href="https://zerowarnings.github.io/chrysoberyl/"><b>API</b></a>
 </p>
 
 </div>
@@ -85,7 +85,7 @@ decoder.
 ## Quick Start
 
 Download an archive for your platform from the
-[latest release](https://github.com/stiven-gjekaj/chrysoberyl/releases/latest).
+[latest release](https://github.com/ZeroWarnings/chrysoberyl/releases/latest).
 Each archive holds the `chrys` binary with PDF, video and mesh support. The
 macOS and Windows binaries also hold the window. Check a download against
 `SHA256SUMS`.

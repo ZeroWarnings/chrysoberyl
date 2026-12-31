@@ -15,7 +15,7 @@ Do you need help with Chrysoberyl? Look here.
 ## Ask a question or report a problem
 
 - Search the existing
-  [issues](https://github.com/stiven-gjekaj/chrysoberyl/issues) first.
+  [issues](https://github.com/ZeroWarnings/chrysoberyl/issues) first.
   Maybe a person asked the same question.
 - If you found a bug, open a bug report. Include the two files that you
   compared, or the smallest pair that shows the problem, and the output.

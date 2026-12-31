@@ -21,7 +21,7 @@ you write the pull request.
 You need `rustup`. The file `rust-toolchain.toml` pins the toolchain, and
 `rustup` installs it on the first build.
 
-    git clone https://github.com/stiven-gjekaj/chrysoberyl
+    git clone https://github.com/ZeroWarnings/chrysoberyl
     cd chrysoberyl
     git config core.hooksPath .githooks
     cargo build -p chrys-cli
