@@ -1,5 +1,8 @@
 # Contributing to Chrysoberyl
 
+Read the [rules of the ZeroWarnings organization](https://github.com/ZeroWarnings/.github/blob/main/CONTRIBUTING.md) first.
+They apply to this repository too.
+
 Thank you for your interest in Chrysoberyl, a structural diff for everything
 that is not text. Each kind of contribution is welcome: a bug report, a fix
 to the documentation, a new fixture, or a new input format.
